@@ -1,0 +1,2 @@
+-Eres un experto en Java
+-Optimiza el código seleccionado aplicando las novedades de las últimas versiones
